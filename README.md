@@ -1,7 +1,7 @@
 # RoleExtract-gemma-3-270m-v1
 
 [![Hugging Face Model](https://img.shields.io/badge/🤗%20Model-bhai2000%2FRoleExtract--gemma--3--270m--v1-yellow)](https://huggingface.co/bhai2000/RoleExtract-gemma-3-270m-v1)
-[![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Demo-Hugging%20Face%20Spaces-blue)](https://huggingface.co/spaces/bhai2000/RoleExtract-gemma-3-270m-v1)
+[![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Demo-Hugging%20Face%20Spaces-blue)](https://huggingface.co/spaces/bhai2000/RoleExtract-270m-demo)
 [![Base Model](https://img.shields.io/badge/Base%20Model-google%2Fgemma--3--270m--it-green)](https://huggingface.co/google/gemma-3-270m-it)
 [![Framework](https://img.shields.io/badge/Trained%20with-TRL%20SFTTrainer-orange)](https://github.com/huggingface/trl)
 
